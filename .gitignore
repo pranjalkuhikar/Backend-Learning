@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# env files — never commit real values
+.env
+.env.*
+!.env.example
+*.env.local
+
+# logs and uploads
+*.log
+npm-debug.log*
+uploads/
